@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark Square Base -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Checkerboard pattern - 4x4 grid -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M27,0h27v27h-27z M81,0h27v27h-27z
+                          M0,27h27v27h-27z M54,27h27v27h-27z
+                          M27,54h27v27h-27z M81,54h27v27h-27z
+                          M0,81h27v27h-27z M54,81h27v27h-27z" />
+</vector>

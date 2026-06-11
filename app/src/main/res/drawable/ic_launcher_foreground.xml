@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chess Knight Piece -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,84 h32 v-4 c0,-4 -4,-8 -4,-16 v-12 c0,-8 -4,-16 -12,-16 c-8,0 -12,4 -16,12 l-4,8 l6,4 l-6,4 l4,4 l10,-4 v12 c0,8 -4,12 -4,16 z" />
+    <!-- Eye Detail -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M48,44 a1.5,1.5 0,1 1,0 -0.1 z" />
+</vector>

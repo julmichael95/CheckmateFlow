@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Resolve AAPT error by using a standard AppCompat theme as parent.
+         The actual Material 3 styling is handled within Compose. -->
+    <style name="Theme.CheckmateFlow" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Optional: Customize status bar for edge-to-edge -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
